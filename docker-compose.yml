@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  python-api-service:
+    build: .
+    container_name: python-api-service
+    image: surest-python-api:latest
+    ports:
+      - "9101:9101"
+    volumes:
+      - .:/app
+    environment:
+      - FLASK_ENV=development
